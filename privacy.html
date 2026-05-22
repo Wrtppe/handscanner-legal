@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Hand Scanner — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0a0a12;
+    --fg: #f4f4f7;
+    --fg-dim: #a8a8b5;
+    --gold: #d4af6a;
+    --hair: rgba(255,255,255,0.08);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 32px; margin: 0 0 4px; }
+  .updated { color: var(--fg-dim); margin: 0 0 32px; font-size: 14px; }
+  h2 { color: var(--gold); font-size: 18px; margin-top: 32px; }
+  p, li { color: var(--fg); font-size: 15px; }
+  ul { padding-left: 22px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--hair); padding: 8px 4px; text-align: left; vertical-align: top; }
+  th { color: var(--gold); font-weight: 600; }
+  a { color: var(--gold); }
+  .back { color: var(--fg-dim); text-decoration: none; font-size: 13px; }
+  .back:hover { color: var(--gold); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a class="back" href="index.html">← Back</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 22 May 2026</p>
+
+  <p>This Privacy Policy describes how Hand Scanner ("we", "us") collects, uses,
+  and protects your personal information when you use the Hand Scanner Android
+  application (the "App"). We respect your privacy and only collect data that is
+  necessary to provide and improve the service.</p>
+
+  <h2>1. Who we are</h2>
+  <p>The data controller for the App is the developer of Hand Scanner. You can
+  reach us at <a href="mailto:support@handscanner.app">support@handscanner.app</a>.</p>
+
+  <h2>2. What we collect</h2>
+  <table>
+    <thead><tr><th>Data</th><th>Purpose</th><th>Retention</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Photographs of your palm (and your partner's palm, if you use Pair Analysis)</td>
+        <td>To generate the personalized reading. Sent to our analysis backend and
+            an AI vision model (xAI Grok via secure server-side API).</td>
+        <td>Stored on our servers for up to 30 days, then deleted automatically.
+            You can request immediate deletion at any time.</td>
+      </tr>
+      <tr>
+        <td>Email address</td>
+        <td>Account creation, sign-in, and customer support.</td>
+        <td>Retained while your account is active. Deleted within 30 days of
+            account deletion.</td>
+      </tr>
+      <tr>
+        <td>Anonymous install identifier (UUID generated on device)</td>
+        <td>To attach scans/subscriptions to your install even if you sign out.</td>
+        <td>Until you uninstall the App or request deletion.</td>
+      </tr>
+      <tr>
+        <td>Subscription / purchase tokens</td>
+        <td>To verify your subscription with Google Play and unlock paid features.</td>
+        <td>Until the subscription expires + 90 days for accounting.</td>
+      </tr>
+      <tr>
+        <td>Crash logs &amp; performance data (Firebase Crashlytics)</td>
+        <td>To detect and fix bugs. Stack traces only — never your photos or
+            readings.</td>
+        <td>Up to 90 days.</td>
+      </tr>
+      <tr>
+        <td>Advertising identifier (Google AAID) and install attribution
+            (AppsFlyer)</td>
+        <td>To measure the performance of our advertising campaigns. You can
+            disable this in the Android system settings ("Opt out of ads
+            personalization").</td>
+        <td>Up to 180 days from your last interaction.</td>
+      </tr>
+      <tr>
+        <td>Device locale, country code, app version</td>
+        <td>To deliver the App in the right language and currency.</td>
+        <td>Anonymous, retained with aggregate analytics.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. What we do NOT collect</h2>
+  <ul>
+    <li>We do not collect contacts, SMS, call logs, location, calendar, or
+        any data outside of what is listed above.</li>
+    <li>We do not sell or rent your personal data to anyone, ever.</li>
+    <li>We do not use your photos to train any AI model.</li>
+  </ul>
+
+  <h2>4. Third-party services we use</h2>
+  <ul>
+    <li><strong>Supabase</strong> — our backend (database + authentication + edge
+        functions). EU servers.
+        <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
+    <li><strong>xAI (Grok)</strong> — provides the vision-language model that
+        analyzes your palm photo. Requests are server-to-server; xAI does not
+        retain images for training under our API agreement.
+        <a href="https://x.ai/legal/privacy-policy">x.ai/legal/privacy-policy</a></li>
+    <li><strong>Google Play Billing</strong> — handles subscription payments and
+        Google Sign-In.
+        <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+    <li><strong>Firebase (Google)</strong> — analytics, crash reporting.
+        <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+    <li><strong>AppsFlyer</strong> — advertising attribution.
+        <a href="https://www.appsflyer.com/legal/services-privacy-policy/">appsflyer.com/legal/services-privacy-policy</a></li>
+  </ul>
+
+  <h2>5. Your rights</h2>
+  <p>You have the right, at any time, to:</p>
+  <ul>
+    <li><strong>Access</strong> — request a copy of the data we hold about you.</li>
+    <li><strong>Delete</strong> — request immediate deletion of your account and
+        all associated data. Email us and we will action it within 30 days.</li>
+    <li><strong>Withdraw consent</strong> — opt out of advertising attribution
+        via your Android system settings, or delete the App.</li>
+    <li><strong>Lodge a complaint</strong> — with your local data protection
+        authority if you believe we are mishandling your data.</li>
+  </ul>
+
+  <h2>6. Children</h2>
+  <p>The App is not directed to children under 13 (or the relevant age in your
+  jurisdiction). We do not knowingly collect data from children. If you believe
+  a child has used the App, please contact us so we can delete the account.</p>
+
+  <h2>7. International transfers</h2>
+  <p>Some processors (Google, xAI, AppsFlyer) may store data in the United
+  States or other countries. We rely on standard contractual clauses and the
+  processors' own certifications (e.g. EU-US Data Privacy Framework where
+  applicable) to safeguard your data.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>We may update this policy from time to time. We will notify you in-app and
+  update the "last updated" date above. Continued use of the App after a change
+  means you accept the updated policy.</p>
+
+  <h2>9. Contact</h2>
+  <p>For privacy questions, deletion requests, or anything else, email
+  <a href="mailto:support@handscanner.app">support@handscanner.app</a>.
+  We aim to respond within 5 business days.</p>
+</div>
+</body>
+</html>
